@@ -18,7 +18,7 @@ Object. See [Cloudflare's Durable Objects pricing and free-plan limits](https://
 
 ## Getting started
 
-Use Node.js 20 or newer and npm. A Cloudflare account is needed for deployment.
+Use Node.js 22.19.0 or newer and npm. A Cloudflare account is needed for deployment.
 
 ```bash
 npm install
